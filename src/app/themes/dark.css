@@ -1,0 +1,101 @@
+/* Charcoal palette and surfaces from the Dizme dark reference. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #2b2d33;
+  --foreground: #fff;
+  --muted: #34363f;
+  --muted-foreground: #b9b5c9;
+  --border: #464852;
+  --input: #555763;
+  --hero-background: #3f4352;
+  --hero-background-image: url('/images/hero-background-dark.jpg');
+  --hero-role-color: #a0cd78;
+  --hero-location-color: #b19bea;
+}
+
+html[data-theme="dark"] .site-header.is-scrolled,
+html[data-theme="dark"] .mobile-nav {
+  background: rgb(43 45 51 / 97%);
+  box-shadow: 0 5px 24px #00000014;
+}
+
+html[data-theme="dark"] .desktop-nav a,
+html[data-theme="dark"] .hero-socials a { color: var(--foreground); }
+html[data-theme="dark"] .desktop-nav a:hover,
+html[data-theme="dark"] .desktop-nav a.active,
+html[data-theme="dark"] .hero-socials a:hover { color: var(--primary); }
+
+html[data-theme="dark"] .hero-background { opacity: 1; }
+html[data-theme="dark"] .hero-description { color: #f0edf6; }
+html[data-theme="dark"] .hero-availability { color: #c3bdd2; }
+html[data-theme="dark"] .portfolio-section,
+html[data-theme="dark"] .services-section { background: none; }
+
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .toolkit-card,
+html[data-theme="dark"] .service-card {
+  background: #34363f;
+  border-color: #41434e;
+  box-shadow: 0 12px 45px #00000012;
+}
+html[data-theme="dark"] .service-card:hover {
+  border-color: #5b4a44;
+  box-shadow: 0 16px 50px #00000024;
+}
+html[data-theme="dark"] .about-canvas { background: #343b36; }
+html[data-theme="dark"] .canvas-circle { background: #444f40; }
+html[data-theme="dark"] .canvas-orbit { border-color: #74806855; }
+html[data-theme="dark"] .canvas-signature { color: #e3ebd8; }
+html[data-theme="dark"] .toolkit-decoration { background: #3c344b; }
+html[data-theme="dark"] .core-skills > span { background: #363d30; color: #d1dfbb; }
+
+html[data-theme="dark"] .feature-icon-0,
+html[data-theme="dark"] .service-icon-0 { color: #c0a3ee; }
+html[data-theme="dark"] .feature-icon-0::before,
+html[data-theme="dark"] .service-icon-0 { background: #433650; }
+html[data-theme="dark"] .feature-icon-1,
+html[data-theme="dark"] .service-icon-1 { color: #b3cc86; }
+html[data-theme="dark"] .feature-icon-1::before,
+html[data-theme="dark"] .service-icon-1 { background: #3a432d; }
+html[data-theme="dark"] .feature-icon-2::before,
+html[data-theme="dark"] .service-icon-3 { background: #4d3831; }
+html[data-theme="dark"] .service-icon-2 { background: #4a412d; color: #e2bd64; }
+html[data-theme="dark"] .service-icon-3 { color: #f09b7e; }
+
+html[data-theme="dark"] .project-label {
+  background: rgb(43 45 51 / 96%);
+  box-shadow: 0 5px 25px #00000018;
+}
+html[data-theme="dark"] .project-discipline,
+html[data-theme="dark"] .preview-caption,
+html[data-theme="dark"] .form-note { color: #b9b5c9; }
+html[data-theme="dark"] .project-preview-note { background: #3c3533; }
+html[data-theme="dark"] .dialog-art > span { background: rgb(43 45 51 / 95%); color: #e0dce9; }
+
+html[data-theme="dark"] .timeline-item::before { background: var(--border); }
+html[data-theme="dark"] .timeline-date,
+html[data-theme="dark"] .education-university { color: #d0c9df; }
+html[data-theme="dark"] .timeline-location,
+html[data-theme="dark"] .education-university > span { color: #ada5bc; }
+html[data-theme="dark"] .timeline-marker,
+html[data-theme="dark"] .education-icon { background: #42364f; color: #bea0e4; }
+html[data-theme="dark"] .timeline-item:first-child .timeline-marker { background: #4b362e; color: #ff956d; }
+html[data-theme="dark"] .current-badge { background: #343f2c; color: #bed99e; }
+html[data-theme="dark"] .education-card { background: linear-gradient(120deg, #36323f, #303239); border-color: #48424f; }
+html[data-theme="dark"] .education-period { color: #c2a9e4; }
+
+html[data-theme="dark"] .contact-form input,
+html[data-theme="dark"] .contact-form textarea { background: #30323a; color: var(--foreground); }
+html[data-theme="dark"] .contact-location { background: #4b362f; color: #f39b79; }
+html[data-theme="dark"] .contact-email { background: #3a432e; color: #b7d38d; }
+html[data-theme="dark"] .contact-phone { background: #44364f; color: #c5a2eb; }
+html[data-theme="dark"] .email-draft { background: #343e2e; border-color: #526047; }
+html[data-theme="dark"] .site-footer { background: #24262b; }
+
+@media (max-width: 767px) {
+  html[data-theme="dark"] .site-header,
+  html[data-theme="dark"] .site-header.is-scrolled {
+    background: rgb(43 45 51 / 97%);
+    box-shadow: 0 1px 10px #00000018;
+  }
+}

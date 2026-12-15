@@ -1,0 +1,16 @@
+/* Default palette. Shared layout and typography stay in globals.css. */
+:root {
+  color-scheme: light;
+  --background: #fff;
+  --foreground: #18171c;
+  --primary: #f75023;
+  --primary-foreground: #fff;
+  --muted: #f8f7fa;
+  --muted-foreground: #716c80;
+  --border: #e9e5ed;
+  --input: #dedbe3;
+  --hero-background: #f9f8f5;
+  --hero-background-image: url('/images/hero-background.jpg');
+  --hero-role-color: #4f8d31;
+  --hero-location-color: #8064c6;
+}
